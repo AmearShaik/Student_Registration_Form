@@ -1,0 +1,76 @@
+<html>
+<head>
+    <title>Student Reg Form</title>
+</head>
+<body>
+
+    <center>
+        <h2>DevOps Lab</h2>
+        <h3>Student Registration Form</h3>
+    </center>
+
+    <form>
+        <table border="1" cellpadding="8" cellspacing="0"
+               bgcolor="lightblue" align="center">
+
+            <tr>
+                <td align="center"><label>Student Name</label></td>
+                <td align="center"><input type="text" name="name"></td>
+            </tr>
+
+            <tr>
+                <td align="center"><label>Roll Number</label></td>
+                <td align="center"><input type="text" name="roll"></td>
+            </tr>
+
+            <tr>
+                <td align="center"><label>Email</label></td>
+                <td align="center"><input type="email" name="email"></td>
+            </tr>
+
+            <tr>
+                <td align="center"><label>Gender</label></td>
+                <td align="center">
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td align="center"><label>Date of Birth</label></td>
+                <td align="center"><input type="date" name="dob"></td>
+            </tr>
+
+            <tr>
+                <td align="center"><label>Course</label></td>
+                <td align="center">
+                    <select name="course">
+                        <option>Select Course</option>
+                        <option>B.Tech</option>
+                        <option>B.E</option>
+                        <option>B.Sc</option>
+                        <option>B.Com</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="center"><label>Address</label></td>
+                <td align="center">
+                    <textarea rows="4" cols="30"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
+
